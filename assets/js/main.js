@@ -382,8 +382,6 @@
               <option>Laptop Support & Computer AMC</option>
               <option>Network & Wi-Fi Solutions</option>
               <option>Data Backup & Recovery</option>
-              <option>CCTV & Biometric Solutions</option>
-              <option>EPABX & Telephone Systems</option>
               <option>Other IT Requirement</option>
             </select>
           </div>
