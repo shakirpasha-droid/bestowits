@@ -149,6 +149,3 @@ Feel free to customize this composition to reflect your specific services and br
 
 *-*-*-*-*-*-*-*
 
-
-Surveillance and Biometric Device
-Installation, troubleshooting, upgrading and maintenance of surveillance and biometric devices.
