@@ -29,9 +29,6 @@
     wifi:{name:"Wi-Fi Solutions",keys:["wifi","wi-fi","wireless","access point","access points","wireless network","coverage"],reply:"We can troubleshoot and design business Wi-Fi, including access-point placement, coverage, configuration and connectivity problems."},
     backup:{name:"Backup & Data Protection",keys:["backup","data backup","storage","nas"],reply:"We can help with business backup planning, storage setup and backup-related support for important files and systems."},
     recovery:{name:"Data Recovery",keys:["data recovery","recover data","recovery","deleted files","hard disk recovery","hdd recovery","ssd recovery"],reply:"We can assess HDD/SSD and storage-media recovery requirements. Recovery feasibility depends on the device condition."},
-    cctv:{name:"CCTV & Surveillance",keys:["cctv","camera","cameras","surveillance","ip camera","dvr","nvr"],reply:"We support CCTV and surveillance projects including installation, configuration, IP cameras, recording systems and troubleshooting."},
-    biometric:{name:"Biometric Attendance",keys:["biometric","attendance machine","fingerprint","essl","attendance"],reply:"We support biometric attendance systems, installation, configuration and technical assistance."},
-    epabx:{name:"EPABX & Telephone",keys:["epabx","pbx","telephone","extension","intercom","office phone"],reply:"We support EPABX, PBX/intercom and office telephone systems including extensions, wiring, configuration and troubleshooting."},
     microsoft:{name:"Microsoft 365 & Windows",keys:["microsoft 365","office 365","m365","windows","active directory","outlook","microsoft"],reply:"We support Windows and Microsoft 365 business environments, including user, desktop and basic administration support."},
     google:{name:"Google Workspace",keys:["google workspace","gmail business","google admin"],reply:"We can assist with Google Workspace business user setup and related IT support."}
   };
@@ -87,7 +84,7 @@
     }
 
     if(/\b(what services|services|what do you|what can you|offer)\b/.test(q)){
-      return "We support computers and laptops, Computer AMC, LAN/networking, Wi-Fi, data backup and recovery, CCTV, biometric attendance, EPABX/telephone, Microsoft 365 and Google Workspace.";
+      return "We support computers and laptops, Computer AMC, LAN/networking, Wi-Fi, data backup and recovery, Microsoft 365 and Google Workspace.";
     }
 
     if(/\b(thank|thanks|thank you)\b/.test(q)){
@@ -267,7 +264,7 @@
 
   function quickButtons(){
     var wrap=document.createElement("div"); wrap.className="bai-quick";
-    ["IT Support","Computer AMC","Networking & Wi-Fi","CCTV","Get a Quote"].forEach(function(label){
+    ["IT Support","Computer AMC","Networking & Wi-Fi","Get a Quote"].forEach(function(label){
       var b=document.createElement("button"); b.textContent=label; b.onclick=function(){input.value=label;submit();}; wrap.appendChild(b);
     });
     messages.appendChild(wrap); messages.scrollTop=messages.scrollHeight;
